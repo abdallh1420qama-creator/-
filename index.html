@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ركن الضيافة - متخصصون في عالم القهوة</title>
+  <meta name="description" content="ركن الضيافة: يقع في شارع عبدالله بن العباس، الرياض.">
+  <meta property="og:title" content="ركن الضيافة">
+  <meta property="og:description" content="استكشف أفضل الخلطات القهوة والتوابل معنا.">
+  <meta property="og:image" content="assets/hero.webp">
+  <link rel="canonical" href="https://ruknaldiyafa.com/">
+  <!-- SEO Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "ركن الضيافة",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "شارع عبدالله بن العباس،  الروابي ",
+      "addressLocality": " الرياض",
+      "postalCode": "21955",
+      "addressCountry": "SA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 21.425,
+      "longitude": 39.825
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "23:00"
+    },
+    "telephone": "+966500000000",
+    "url": "https://ruknaldiyafa.com"
+  }
+  </script>
+  <!-- Fonts (Google CDN, لكن يشتغل offline بعد أول تحميل) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN (يشتغل offline بعد cache) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            whiteish: '#f9f9f9', // أبيض فاتح
+            coffee: '#4A2C0B', // بني غامق للوضوح
+            accent: '#D4A373',
+            whatsapp: '#25D366',
+            instagram: '#E1306C',
+            email: '#007BFF',
+            maps: '#4285F4',
+          },
+          fontFamily: {
+            sans: ['Cairo', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <!-- FontAwesome CDN (أيقونات، fallback text إذا فشل) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- PWA Basics -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#FFFFFF">
+  <!-- Styles (Vanilla CSS للوضوح والأداء) -->
+  <style>
+    body { background: #f9f9f9; color: #000; } /* فاتح مع نص أسود */
+    .glassmorphism { backdrop-filter: blur(10px); background: rgba(255,255,255,0.5); border: 1px solid rgba(200,200,200,0.5); box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+    .neumorphism { background: #f9f9f9; border-radius: 0.5rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+    .social-icon { color: #666; transition: all 0.3s ease; }
+    .social-icon:hover { transform: scale(1.1); }
+    [data-brand="whatsapp"]:hover { color: #25D366; }
+    [data-brand="instagram"]:hover { color: #E1306C; }
+    [data-brand="email"]:hover { color: #007BFF; }
+    [data-brand="maps"]:hover { color: #4285F4; }
+    h1, h2, p { text-shadow: 0 1px 2px rgba(0,0,0,0.2); } /* للوضوح */
+    section { min-height: 50vh; } /* يضمن الظهور */
+  </style>
+</head>
+<body class="font-sans antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 glassmorphism py-4">
+    <nav class="container mx-auto px-6 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold text-coffee">ركن الضيافة</a>
+      <ul class="flex space-x-6 rtl:space-x-reverse">
+        <li><a href="#hero" class="hover:text-accent">الرئيسية</a></li>
+        <li><a href="#about" class="hover:text-accent">عنا</a></li>
+        <li><a href="#location" class="hover:text-accent">الموقع</a></li>
+        <li><a href="#footer" class="hover:text-accent">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section - من الصفر -->
+<section id="hero" class="min-h-screen relative flex items-center justify-center text-center overflow-hidden">
+  <!-- الطبقة الأولى: الخلفية (صورة) -->
+  <div class="absolute inset-0 bg-cover bg-center"
+       style="background-image: url('https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');">
+       <!-- بديل جيد: دلة قهوة عربية + تمر + جو ضيافة نظيف -->
+  </div>
+
+  <!-- الطبقة الثانية: overlay تعتم متوسط/قوي عشان النصوص تبان بوضوح -->
+  <div class="absolute inset-0 bg-black/65"></div>
+
+  <!-- المحتوى (النصوص والزر) فوق الطبقتين -->
+  <div class="relative z-10 container mx-auto px-6 max-w-4xl" dir="rtl">
+    <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white drop-shadow-2xl leading-tight">
+      ركن الضيافة
+    </h1>
+    <p class="text-xl md:text-3xl mb-12 text-white drop-shadow-xl leading-relaxed">
+     عالم القهوة 
+    </p>
+    <a href="#about" 
+       class="neumorphism inline-block px-12 py-6 text-xl md:text-2xl font-bold bg-accent text-white hover:bg-coffee transition-all duration-300 shadow-2xl hover:shadow-4xl hover:scale-105">
+      اكتشف المزيد
+    </a>
+  </div>
+</section>
+
+  <!-- About Section -->
+<section id="about" class="py-20 container mx-auto px-6">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+    <!-- العمود الأول (يسار في RTL): النصوص -->
+    <div class="neumorphism p-8">
+      <h2 class="text-4xl font-bold mb-6 text-coffee">عن ركن الضيافة</h2>
+      <p class="mb-4">ركن الضيافة تقديم القهوة العربية - الشاهي بجميع انواعة - الكبتشينو - والعصيرات - والمشروبات الساخنة والباردة .</p>
+      <p class="mb-4">يقع في قلب الرياض، حي الروابي، شارع عبدالله بن العباس، ونقدم خدماتنا لعشاق القهوة في جميع أنحاء الرياض والمملكة.هنا من عام 1420 هـ حي الروابي شارع عبد الله بن العباس .</p>
+    </div>
+
+    <!-- العمود الثاني (يمين في RTL): الأربع صور في شبكة 2×2 -->
+    <div class="bg-accent/10 rounded-lg p-4 overflow-hidden">
+      <div class="grid grid-cols-2 gap-4">
+        <!-- صورة 1 -->
+        <img 
+          src="img/img6.jpeg" 
+          alt="حبوب قهوة" 
+          loading="lazy" 
+          class="w-full h-40 md:h-56 object-cover rounded-lg shadow-md"
+        >
+        <!-- صورة 2 -->
+        <img 
+          src="img/img5.jpeg" 
+          alt="توابل وقهوة" 
+          loading="lazy" 
+          class="w-full h-40 md:h-56 object-cover rounded-lg shadow-md"
+        >
+        <!-- صورة 3 -->
+        <img 
+          src="img/img4.jpeg" 
+          alt="منتجات مطاحن" 
+          loading="lazy" 
+          class="w-full h-40 md:h-56 object-cover rounded-lg shadow-md"
+        >
+        <!-- صورة 4 -->
+        <img 
+          src="img/img1.jpeg" 
+          alt="دلة قهوة عربية" 
+          loading="lazy" 
+          class="w-full h-40 md:h-56 object-cover rounded-lg shadow-md"
+        >
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Location Section -->
+  <section id="location" class="py-20 bg-gray-50 min-h-[50vh]">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6 text-coffee">موقعنا</h2>
+      <p class="mb-8">يقع ركن الضيافة في شارع عبدالله بن العباس، الروابي ، الرياض . مرحباً بكم لزيارتنا!</p>
+      <div class="neumorphism mx-auto w-full max-w-4xl h-96">
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3624.75165032793!2d46.7911117!3d24.7010626!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f073c36bdef21%3A0x4fcaa29b832d5576!2z2LHZg9mGINix2K3ZhNiq2Yog2YTZhNit2YHZhNin2Ko!5e0!3m2!1sar!2ssa!4v1772805619170!5m2!1sar!2ssa" width="850" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="bg-gray-50 py-8">
+    <div class="container mx-auto px-6 flex flex-col items-center">
+      <p class="mb-4">&copy; خالد قمع حقوق الطبع والنشر </p>
+      <div class="flex space-x-6 rtl:space-x-reverse">
+        <a href="mailto:hdhevegdhdghr5432@gmail.com" data-brand="email" class="social-icon text-2xl" aria-label="البريد الإلكتروني"><i class="fas fa-envelope"></i></a>
+        <a href="https://wa.me/+966511432404" data-brand="whatsapp" class="social-icon text-2xl" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://instagram.com/Rehlaty2024" data-brand="instagram" class="social-icon text-2xl" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.google.com/maps/place/%D8%B1%D9%83%D9%86+%D8%B1%D8%AD%D9%84%D8%AA%D9%8A+%D9%84%D9%84%D8%AD%D9%81%D9%84%D8%A7%D8%AA%E2%80%AD/@24.7010626,46.7911117,17z/data=!4m6!3m5!1s0x3e2f073c36bdef21:0x4fcaa29b832d5576!8m2!3d24.7010577!4d46.7885368!16s%2Fg%2F11l28j51j3?entry=ttu&g_ep=EgoyMDI2MDMwMi4wIKXMDSoASAFQAw%3D%3D" data-brand="maps" class="social-icon text-2xl" aria-label="خرائط جوجل"><i class="fas fa-map-marker-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script بسيط لhover (Vanilla JS, no external) -->
+  <script>
+    document.querySelectorAll('.social-icon').forEach(icon => {
+      icon.addEventListener('mouseenter', () => icon.style.transform = 'scale(1.2)');
+      icon.addEventListener('mouseleave', () => icon.style.transform = 'scale(1)');
+    });
+  </script>
+</body>
+</html>
